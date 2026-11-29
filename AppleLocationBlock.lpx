@@ -1,0 +1,7 @@
+#!name = 屏蔽 Apple 定位服务
+#!desc = 拒绝访问 gs-loc.apple.com 和 gs-loc-cn.apple.com
+#!tag = 工具
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
