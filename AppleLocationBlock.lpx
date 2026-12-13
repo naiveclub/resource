@@ -1,7 +1,7 @@
-#!name = 屏蔽 Apple 定位服务
-#!desc = 拒绝访问 gs-loc.apple.com 和 gs-loc-cn.apple.com
-#!tag = 工具
+#!name=iReloc Anti-Snapback
+#!desc=Block Apple Wi-Fi/Cell location verification domains (gs-loc) to stabilize long-distance virtual GPS without breaking Apple Maps.
 
 [Rule]
-DOMAIN,gs-loc.apple.com,REJECT
-DOMAIN,gs-loc-cn.apple.com,REJECT
+DOMAIN-SUFFIX,gs-loc.apple.com,REJECT
+DOMAIN-SUFFIX,gs-loc-cn.apple.com,REJECT
+DOMAIN-KEYWORD,gs-loc,REJECT
